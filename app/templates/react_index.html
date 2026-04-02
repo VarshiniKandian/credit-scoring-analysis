@@ -1,0 +1,71 @@
+{% extends "react_base.html" %}
+
+
+  {% block extra_style %} 
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- BoxIcons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="static/default.css">
+
+  {% endblock %}
+</head>
+{% block content %}
+<!-- Navbar -->
+<section class="position-relative text-center d-flex flex-column justify-content-center ms-5 me-5">
+  <div id="navbar-root"
+       data-theme="dark"
+       data-logo="Credit Scoring Prediction"
+       data-logo-position="left"
+       data-nav-align="right"
+       data-rounded="true"
+       data-animate-type="animate__zoomInDown"
+       data-nav-items='[
+         {"name":"Home","link":"/","icon":"fa-solid fa-house"},
+         {"name":"Admin","link":"/admin/login","icon":"fa-solid fa-user-tie"},
+         {"name":"Employee","link":"/user/register","icon":"fa-solid fa-user"}
+       ]'></div>
+</section>
+
+
+  <section class="hero">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+
+    <div class="hero-content">
+      <h1>Credit Scoring Prediction<br> Using Deep Learning Models</h1>
+      <p>
+        Transforming the financial sector with intelligent, data-driven credit scoring.  
+        Our deep learning model evaluates multiple risk factors, ensuring accurate, unbiased, and efficient financial decisions.
+      </p>
+      <a href="/project_info" class="btn"><i class='bx bx-line-chart'></i> Explore Project</a>
+
+      <div class="features">
+        <div class="feature-card">
+          <i class='bx bx-brain'></i>
+          <h3>AI Intelligence</h3>
+          <p>Applies neural networks to predict creditworthiness with precision.</p>
+        </div>
+        <div class="feature-card">
+          <i class='bx bx-trending-up'></i>
+          <h3>Risk Optimization</h3>
+          <p>Reduces lending risks using historical and real-time data patterns.</p>
+        </div>
+        <div class="feature-card">
+          <i class='bx bx-bar-chart-alt-2'></i>
+          <h3>Performance Metrics</h3>
+          <p>Visual dashboards showcase accuracy, recall, and precision metrics.</p>
+        </div>
+        <div class="feature-card">
+          <i class='bx bx-lock'></i>
+          <h3>Data Security</h3>
+          <p>Maintains privacy through secure data encryption and ML pipelines.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+<script type="text/babel" src="{{ url_for('static', filename='react_components/GlossNavbar.js') }}"></script>
+{% endblock %}

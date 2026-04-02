@@ -1,0 +1,46 @@
+{% extends "react_base.html" %}
+
+
+{% block content %}
+
+<!-- Background -->
+<div class="position-absolute w-100" style="z-index:-1;">
+  <div id="vanta-bg" data-type="fog" style="width:100vw; height:130vh;"></div>
+</div>
+<section class="position-relative text-center d-flex flex-column justify-content-center align-items-center ms-5 me-5">
+  
+
+
+  <!-- Card Root -->
+  <div
+    id="card-root"
+    data-title="Abstract"
+    data-text="The increasing complexity and volume of financial and behavioural data in modern credit scoring and risk assessment present significant challenges to traditional modelling methods. Existing approaches often struggle with integrating structured numerical records and unstructured user behaviour signals, limiting their ability to capture meaningful temporal and non-linear patterns. All existing ML models were designed just to train and predict the score and these models do not capture temporal features which make existing algorithms predict inaccurate scores. Temporal features refer to changes in dataset happen over different points of time and these changes can be tracked using time series algorithms such as LSTM. In proposed paper author has employed LSTM algorithm to predict credit score using temporal features. LSTM algorithm was fine-tuned using hybrid loss function which accurately differentiates between good and bad scores, binary cross-entropy function defined to predict binary classes such as Good and Bad score. This modification in existing LSTM algorithm is called the Proposed Hybrid LSTM model. LSTM performance is further optimized with MINMAX normalization, SMOTE to handle imbalance data, RFE for feature selection and PCA for dimension reduction. Author has evaluated the Hybrid LSTM model on various datasets such as German Credit Risk, Credit Risk, UTCD, and THUCNEWS. Among all, the Credit Risk dataset looks suitable for the proposed application. Training on all datasets takes much time, so the proposed Hybrid LSTM model is trained only on the Credit Risk dataset."
+  ></div>
+
+  <!-- Cards Root -->
+  <div id="cards-root" class="d-flex justify-content-center flex-wrap mt-5"></div>
+
+  <div style="display:flex; justify-content:center;">
+    <a href="/" class="btn btn-danger">Back to Home</a>
+  </div>
+
+</section>
+
+  <!-- ✅ JSON data block (before components) -->
+  <script id="card-data" type="application/json">
+    {{ card_data | tojson | safe }}
+  </script>
+
+  <!-- ✅ Your React Components -->
+  <script type="text/babel" src="{{ url_for('static', filename='react_components/GlossyCard.js') }}"></script>
+  <script type="text/babel" src="{{ url_for('static', filename='react_components/InfoCard.js') }}"></script>
+
+  <!-- ✅ Vanta Background Dependencies -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r121/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+
+  <!-- ✅ Vanta Background Component -->
+  <script type="text/babel" src="{{ url_for('static', filename='react_components/VantaBackground.js') }}"></script>
+
+{% endblock content %}

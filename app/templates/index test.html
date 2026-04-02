@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Credit Scoring Prediction | Deep Learning</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <!-- BoxIcons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top right, #1a1f2b, #0a0d14 80%);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Glowing Background Orbs */
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: 0.4;
+      animation: float 10s infinite alternate ease-in-out;
+    }
+
+    .orb1 {
+      width: 300px;
+      height: 300px;
+      background: #00f0ff;
+      top: 10%;
+      left: -10%;
+    }
+
+    .orb2 {
+      width: 400px;
+      height: 400px;
+      background: #005eff;
+      bottom: -10%;
+      right: -10%;
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); }
+      to { transform: translateY(-30px); }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 900px;
+      animation: fadeUp 1.5s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .hero h1 {
+      font-size: 2.8rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, #00f0ff, #0072ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 20px;
+      text-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+    }
+
+    .hero p {
+      font-size: 1.15rem;
+      color: #cccccc;
+      line-height: 1.8;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 35px;
+      background: linear-gradient(90deg, #0072ff, #00f0ff);
+      color: #fff;
+      border-radius: 40px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      text-decoration: none;
+      transition: 0.3s ease;
+      box-shadow: 0 0 20px rgba(0, 224, 255, 0.4);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 0 35px rgba(0, 224, 255, 0.7);
+    }
+
+    /* Features */
+    .features {
+      margin-top: 80px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      z-index: 2;
+      position: relative;
+    }
+
+    .feature-card {
+      width: 260px;
+      padding: 30px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(8px);
+      text-align: center;
+      transition: 0.4s ease;
+      cursor: pointer;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 0 25px rgba(0, 224, 255, 0.4);
+    }
+
+    .feature-card i {
+      font-size: 40px;
+      color: #00f0ff;
+      margin-bottom: 15px;
+    }
+
+    .feature-card h3 {
+      color: #fff;
+      font-size: 1.2rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      color: #bbb;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+
+
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+
+    <div class="hero-content">
+      <h1>Credit Scoring Prediction<br> Using Deep Learning Models</h1>
+      <p>
+        Transforming the financial sector with intelligent, data-driven credit scoring.  
+        Our deep learning model evaluates multiple risk factors, ensuring accurate, unbiased, and efficient financial decisions.
+      </p>
+      <a href="project_info.html" class="btn"><i class='bx bx-line-chart'></i> Explore Project</a>
+
+      <div class="features">
+        <div class="feature-card">
+          <i class='bx bx-brain'></i>
+          <h3>AI Intelligence</h3>
+          <p>Applies neural networks to predict creditworthiness with precision.</p>
+        </div>
+        <div class="feature-card">
+          <i class='bx bx-trending-up'></i>
+          <h3>Risk Optimization</h3>
+          <p>Reduces lending risks using historical and real-time data patterns.</p>
+        </div>
+        <div class="feature-card">
+          <i class='bx bx-bar-chart-alt-2'></i>
+          <h3>Performance Metrics</h3>
+          <p>Visual dashboards showcase accuracy, recall, and precision metrics.</p>
+        </div>
+        <div class="feature-card">
+          <i class='bx bx-lock'></i>
+          <h3>Data Security</h3>
+          <p>Maintains privacy through secure data encryption and ML pipelines.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+
+</body>
+</html>

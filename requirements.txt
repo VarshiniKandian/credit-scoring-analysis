@@ -1,0 +1,12 @@
+tensorflow
+keras
+pandas
+numpy
+scikit-learn
+xgboost
+imbalanced-learn
+shap
+matplotlib
+seaborn
+flask
+openpyxl
